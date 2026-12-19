@@ -15,8 +15,8 @@ This document contains the complete and uncompressed text representation of Must
 ---
 
 ## 2. Contact & Social Links
-- **Official Website:** https://msalihberk.github.io/
-- **Email:** msalihberk@proton.me
+- **Official Website:** https://msalihberk.me/
+- **Email:** contact@msalihberk.me
 - **GitHub:** https://github.com/msalihberk
 - **Medium Technical Articles:** https://medium.com/@msalihberk
 - **X (Twitter):** https://x.com/msalihberkk
